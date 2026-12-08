@@ -1,0 +1,220 @@
+{
+  "cards": [
+    {
+      "id": "higgins-immaculate",
+      "name": "Jayden Higgins",
+      "set": "2025 Immaculate Collection Premium RC Patch Auto · 64/99",
+      "price": 80,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/higgins-immaculate.jpg"
+    },
+    {
+      "id": "higgins-phoenix",
+      "name": "Jayden Higgins",
+      "set": "2025 Panini Phoenix #180 RC Auto Mojo 12/15 · SGC 10, Auto 10",
+      "price": 60,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/higgins-phoenix.jpg"
+    },
+    {
+      "id": "higgins-black",
+      "name": "Jayden Higgins",
+      "set": "2025 Panini Black Sizeable Signatures RC Patch Auto · Green foil",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/higgins-black.jpg"
+    },
+    {
+      "id": "higgins-mosaic",
+      "name": "Jayden Higgins",
+      "set": "2025 Mosaic #286 Tessellation RC · PSA 10",
+      "price": 50,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/higgins-mosaic.jpg"
+    },
+    {
+      "id": "quinn-ewers",
+      "name": "Quinn Ewers",
+      "set": "2025 National Treasures Collegiate RC Patch Auto · 17/25",
+      "price": 75,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/quinn-ewers.jpg"
+    },
+    {
+      "id": "drake-london",
+      "name": "Drake London",
+      "set": "2022 Chronicles Prizm Black Sig Blue Auto · PSA 10, Auto 10",
+      "price": 650,
+      "obo": true,
+      "sold": false,
+      "image": "images/cards/drake-london.jpg"
+    },
+    {
+      "id": "breece-hall",
+      "name": "Breece Hall",
+      "set": "2022 Immaculate Collection #113 RC Patch Auto · 72/99 · BGS 7.5",
+      "price": 70,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/breece-hall.jpg"
+    },
+    {
+      "id": "jaylin-noel",
+      "name": "Jaylin Noel",
+      "set": "2025 Panini Black RC Patch Auto · Ruby /20",
+      "price": 60,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/jaylin-noel.jpg"
+    },
+    {
+      "id": "isaac-teslaa",
+      "name": "Isaac TeSlaa",
+      "set": "2025 Panini Photogenic Rookie Introduction Auto · /5",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/isaac-teslaa.jpg"
+    },
+    {
+      "id": "will-anderson",
+      "name": "Will Anderson Jr.",
+      "set": "2023 Donruss Optic Rated Rookie Auto · Purple",
+      "price": 60,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/will-anderson.jpg"
+    },
+    {
+      "id": "danielle-hunter",
+      "name": "Danielle Hunter",
+      "set": "2025 Panini Prizm Patch Auto · Silver",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/danielle-hunter.jpg"
+    },
+    {
+      "id": "tank-dell",
+      "name": "Tank Dell",
+      "set": "Panini Spectra Spectral Auto · Texans",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/tank-dell.jpg"
+    },
+    {
+      "id": "deebo-samuel",
+      "name": "Deebo Samuel",
+      "set": "2025 Panini Rookies & Stars Signatures · Green",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/deebo-samuel.jpg"
+    },
+    {
+      "id": "brevin-jordan",
+      "name": "Brevin Jordan",
+      "set": "2021 Donruss Optic #288 Rated Rookie Auto Green · PSA 9",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/brevin-jordan.jpg"
+    },
+    {
+      "id": "woody-marks-rookies-stars",
+      "name": "Woody Marks",
+      "set": "2025 Rookies & Stars RC · Ice FOTL /22",
+      "price": 15,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/woody-marks-rookies-stars.jpg"
+    },
+    {
+      "id": "woody-marks-tessellation",
+      "name": "Woody Marks",
+      "set": "2025 Mosaic RC · Tessellation /15",
+      "price": 20,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/woody-marks-tessellation.jpg"
+    },
+    {
+      "id": "woody-marks-green",
+      "name": "Woody Marks",
+      "set": "2025 Mosaic RC · Green",
+      "price": 5,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/woody-marks-green.jpg"
+    },
+    {
+      "id": "woody-marks-pink",
+      "name": "Woody Marks",
+      "set": "2025 Mosaic RC · Pink",
+      "price": 25,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/woody-marks-pink.jpg"
+    },
+    {
+      "id": "woody-marks-orange",
+      "name": "Woody Marks",
+      "set": "2025 Mosaic RC · Orange",
+      "price": 15,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/woody-marks-orange.jpg"
+    },
+    {
+      "id": "jared-goff",
+      "name": "Jared Goff",
+      "set": "Topps · Lions Blue Border",
+      "price": null,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/jared-goff.jpg"
+    },
+    {
+      "id": "mega-charizard-x",
+      "name": "Mega Charizard X ex",
+      "set": "Pokémon · MEP 023 Promo",
+      "price": 25,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/mega-charizard-x.jpg"
+    },
+    {
+      "id": "mega-dragonite",
+      "name": "Mega Dragonite ex",
+      "set": "Pokémon · Ascended Heroes Full Art",
+      "price": 20,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/mega-dragonite.jpg"
+    },
+    {
+      "id": "charizard-vstar",
+      "name": "Charizard VSTAR",
+      "set": "Pokémon · SWSH262 Promo",
+      "price": 60,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/charizard-vstar.jpg"
+    },
+    {
+      "id": "lucario-vstar",
+      "name": "Lucario VSTAR",
+      "set": "Pokémon · SWSH291 Promo",
+      "price": 10,
+      "obo": false,
+      "sold": false,
+      "image": "images/cards/lucario-vstar.jpg"
+    }
+  ]
+}
