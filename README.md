@@ -10,10 +10,10 @@
 - Shop: https://noobcards.org
 - Admin: https://noobcards.org/#admin (or the Admin link in the footer)
 
-## Optional card scanner
-Add a variable ANTHROPIC_API_KEY with a key from console.anthropic.com, then redeploy.
-The scanner appears on the site only when the key is set. Each scan costs a small amount on that account.
-SCAN_LIMIT_PER_HOUR (default 15) limits scans per visitor per hour.
+## Card scanner
+The scanner uses Netlify's built-in AI (AI Gateway), billed to the Netlify team's credits. No key needed.
+Limits: SCAN_LIMIT_PER_HOUR (default 5 per visitor) and SCAN_LIMIT_PER_DAY (default 25 for the whole site).
+To use your own Anthropic key instead, add ANTHROPIC_API_KEY in Netlify environment variables.
 
 ## Files
 - index.html: the site

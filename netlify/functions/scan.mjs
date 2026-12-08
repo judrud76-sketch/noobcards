@@ -1,3 +1,4 @@
+import Anthropic from "@anthropic-ai/sdk";
 import { json, rateLimit, clientIp } from "../lib/shared.mjs";
 
 const PROMPT = `You are helping a small trading-card shop price a card from a photo.
@@ -17,38 +18,36 @@ export default async (req, context) => {
   if (req.method !== "POST") return json({ error: "method_not_allowed" }, 405);
   if (!key) return json({ error: "not_configured" }, 503);
 
-  const perHour = Number(process.env.SCAN_LIMIT_PER_HOUR || 15);
+  // Limits protect the site's AI credits: per visitor per hour, and for the whole site per day.
+  const perHour = Number(process.env.SCAN_LIMIT_PER_HOUR || 5);
+  const perDay = Number(process.env.SCAN_LIMIT_PER_DAY || 25);
   if (!(await rateLimit(`scan/${clientIp(req, context)}`, perHour, 3600))) return json({ error: "too_many_scans" }, 429);
+  if (!(await rateLimit("scan-day/all", perDay, 86400))) return json({ error: "daily_limit" }, 429);
 
   const type = (req.headers.get("content-type") || "").split(";")[0].trim();
   if (!TYPES.includes(type)) return json({ error: "unsupported_type" }, 415);
   const buf = await req.arrayBuffer();
   if (!buf.byteLength || buf.byteLength > 4.5 * 1024 * 1024) return json({ error: "too_large" }, 413);
 
-  let res;
+  let text = "";
   try {
-    res = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({
-        model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
-        max_tokens: 800,
-        messages: [{
-          role: "user",
-          content: [
-            { type: "image", source: { type: "base64", media_type: type, data: Buffer.from(buf).toString("base64") } },
-            { type: "text", text: PROMPT },
-          ],
-        }],
-      }),
+    const client = new Anthropic(); // Netlify AI Gateway supplies the key and address
+    const msg = await client.messages.create({
+      model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
+      max_tokens: 800,
+      messages: [{
+        role: "user",
+        content: [
+          { type: "image", source: { type: "base64", media_type: type, data: Buffer.from(buf).toString("base64") } },
+          { type: "text", text: PROMPT },
+        ],
+      }],
     });
-  } catch {
-    return json({ error: "upstream_error" }, 502);
+    text = (msg.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n");
+  } catch (e) {
+    console.error("scan failed", e && e.status, e && e.message);
+    return json({ error: e && e.status === 429 ? "busy" : "upstream_error" }, 502);
   }
-  if (!res.ok) return json({ error: res.status === 429 ? "busy" : "upstream_error" }, 502);
-
-  const data = await res.json().catch(() => null);
-  const text = ((data && data.content) || []).filter((b) => b.type === "text").map((b) => b.text).join("\n");
   const start = text.indexOf("{"), end = text.lastIndexOf("}");
   if (start < 0 || end <= start) return json({ error: "unreadable" }, 502);
   try {
